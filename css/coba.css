@@ -1,0 +1,600 @@
+* {
+  font-family: 'Poppins', sans-serif !important;
+}
+body{
+    background-color: #FAF9EE;
+    width: 100%;
+}
+html, body {
+  overflow-x: hidden;
+}
+
+/* -----section hero----- */
+.hero{
+    display: flex;
+    padding: 0 90px;
+    /* justify-content: space-between; */
+}
+.hero img{
+    height: 510px;
+    width: 510px;
+    /* margin-left: 80px; */
+}
+.hero .title{
+    padding-top: 110px;
+    /* width: 40%; */
+}
+.hero .title h1{
+    font-size: 40px;
+    margin: 0;
+}
+/* .intro{
+    margin: 0;
+} */
+.hero .title p{
+    width: 50%;
+    color: #556070;
+    margin: 10px 0;
+}
+.intro{
+    margin-bottom: 40px;
+}
+.view{
+    width: 50%;
+    text-align: center;
+    /* margin: 10px 0; */
+}
+.view a{
+    text-decoration: none;
+    color: #1e1e1e;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); */
+    background: #A2AF9B;
+    /* margin-top: 20px; */
+}
+.view a:hover{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* -----section about----- */
+.about{
+    padding: 35px 140px;
+    background-color: #DCCFC0;
+}
+.about h1{
+    font-size: 40px;
+    padding-left: 75px;
+}
+.about .isi{
+    display: flex;
+    justify-content: space-between;
+    gap: 10%;
+}
+.about img{
+    width: 350px;
+    height: 350px;
+    border-radius: 100%;
+}
+.aboutme{
+    margin-top: 35px;
+}
+.about p{
+    text-indent: 6em;
+    color: #556070;
+    text-align: justify;
+    margin: 10px 0;
+}
+.about .deskripsi{
+    margin-bottom: 40px;
+}
+.about .cv{
+    margin-left: 6em;
+}
+.about a{
+    text-decoration: none;
+    color: #1e1e1e;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); */
+    background: #A2AF9B;
+    /* margin-top: 20px; */
+}
+.about a:hover{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+/* popup cv pdf */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    background-color: rgba(0,0,0,0.6); 
+    justify-content: center;
+    align-items: center;
+}
+/* Popup content */
+.modal-content {
+    background: #fff;
+    width: 80%;
+    height: 80%;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+}
+/* Embed PDF */
+.pdf-viewer {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* -----section project----- */
+.project{
+    padding: 30px 150px;
+}
+.project .title{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.project .title h1{
+    font-size: 40px;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.project .title p{
+    color: #556070;
+    margin: 0;
+}
+.project .content{
+    text-align: center;
+    justify-items: center;
+}
+.project .content .container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 kolom */
+    /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  */
+    justify-items: center;
+    margin-bottom: 30px;
+}
+.project .content .container .item{
+    background-color: #DCCFC0;
+    margin: 20px;
+    border-radius: 8px;
+    padding: 15px;
+    width: fit-content;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.project .content .container .hidden{
+    display: none;
+}
+.project .content .container img{
+    /* width: 330px; */
+    width: 100%;
+    /* height: 220px; */
+    height: auto;
+    border-radius: 8px;
+    /* box-shadow: 0 4px 20px rgba(0,0,0,0.3); */
+}
+.project .content .container .isi{
+    width: 330px;
+    margin: 20px 0;
+}
+.project .content .container .deskripsi{
+    height: 140px;
+    text-align: left;
+}
+.project .content .container .tag{
+    font-size: 12px;
+    color: #556070;
+    margin: 0;
+}
+.project .content .container h3{
+    font-size: 18px;
+    margin: 0;
+}
+.project .content .container p{
+    font-size: 16px;
+    color: #556070;
+    margin: 0;
+    text-align: justify;
+    margin-top: 10px;
+}
+.project .content .container .btn{
+    display: flex;
+    gap: 10px;
+}
+.project .content .container .btn a{
+    text-decoration: none;
+    color: #1e1e1e;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); */
+    background: #A2AF9B;
+    /* margin-top: 20px; */
+}
+.project .content .container .btn a:hover{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.project .content a{
+    text-decoration: none;
+    color: #1e1e1e;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); */
+    background: #A2AF9B;
+    /* margin-top: 20px; */
+}
+.project .content a:hover{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* -----section skills----- */
+.skills{
+    padding: 25px 45px;
+    background-color: #DCCFC0;
+}
+.skills h1{
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+    margin-bottom: 20px;
+}
+.skills .container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+.skills .container .item{
+    padding: 20px;
+    background-color: #EEE;
+    width: 650px;
+    border-radius: 8px;
+}
+.skills .container .item h2{
+    font-size: 18px;
+    margin: 0;
+    margin-bottom: 10px;
+}
+.skills .container .item p{
+    color: #556070;
+    margin: 0;
+}
+.skills .container .item .ikons{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.skills .container .item .ikon{
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border-radius: 100%;
+    overflow: hidden; /* memotong gambar yg keluar dari div */
+}
+.skills .container .item img{
+    width: 100%;
+    height: auto;
+}
+
+/* -----section contact----- */
+.contact{
+    padding: 20px 190px;
+}
+.contact .title{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.contact .title h1{
+    font-size: 40px;
+    margin: 0;
+}
+.contact .title p{
+    color: #556070;
+    margin: 0;
+}
+.contact .contain{
+    display: flex;
+    justify-content: center;
+    gap: 140px;
+}
+.contact .contain .information{
+    width: 500px;
+}
+.contact .contain .information .info{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.contact .contain .information i{
+    font-size: xx-large;
+    padding: 6px;
+    border-radius: 8px;
+    color: #556070;
+}
+.contact .contain .info i{
+    background-color: #A2AF9B;
+}
+.contact .contain .information .deskripsi{
+    align-content: center;
+}
+.contact .contain .information h5{
+    color: #556070;
+    font-size: 16px;
+    margin: 0;
+}
+.contact .contain .information p{
+    font-size: 18px;
+    margin: 0;
+}
+.contact .contain .information .ikon{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.contact .contain .ikon i:hover{
+    background-color: #A2AF9B;
+}
+.contact .contain .message form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 500px;
+}
+.contact .contain .message input{
+    font-size: 18px;
+    color: #556070;
+    border: none;
+    border-bottom: 1px solid #556070;
+    padding: 8px 4px;
+    outline: none;
+    background: transparent;
+}
+.contact .contain .message .send{
+    text-align: center;
+}
+.contact .contain .message input#send{
+    width: fit-content;
+    color: black;
+    padding: 10px;
+    border: none;
+    background-color: #A2AF9B;
+    border-radius: 8px;
+}
+.contact .contain .message input#send:hover{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* untuk layar max 768px (tablet & HP) */
+@media (max-width: 768px) {
+    /* -----section hero----- */
+    .hero{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding-bottom: 20px;
+    }
+    .hero img{
+        width: 90%;
+        height: 90%;
+        order: -1;
+    }
+    .hero .title{
+        padding: 0;
+    }
+    .hero .title h1{
+        font-size: 28px;
+    }
+    .hero .title p{
+        width: 100%;
+        margin: 0;
+    }
+    .intro{
+        margin-bottom: 20px;
+    }
+    .view{
+        width: 100%;
+    }
+
+    /* -----section about----- */
+    .about{
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .about .isi{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .about h1{
+        padding: 0;
+    }
+    /* .aboutme{
+        margin-top: 30px;
+    } */
+    .about .deskripsi{
+        margin-bottom: 30px;
+    }
+    .about p{
+        margin: 0;
+    }
+    .about .cv{
+        margin: 0;
+    }
+
+    /* -----section project----- */
+    .project .content .container{
+        grid-template-columns: repeat(1, 1fr); /* 2 kolom */
+    }
+    .project .content .container img{
+        width: 220px;
+        height: 110px;
+    }
+    .project .content .container .isi{
+        width: 220px;
+        margin: 10px 0;
+    }
+    .project .content .container .deskripsi{
+        height: 160px;
+    }
+    .project .content .container h3{
+        font-size: 16px;
+    }
+    .project .content .container p{
+        font-size: 14px;
+        margin-top: 5px;
+    }
+    .project .content .container .btn a{
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    /* -----section skills----- */
+    .skills .container{
+        flex-direction: column;
+        gap: 25px;
+    }
+    .skills .container .item{
+        width: fit-content;
+    }
+
+    /* -----section contact----- */
+    .contact .title{
+        margin-bottom: 70px;
+    }
+    .contact .contain{
+        flex-direction: column;
+        gap: 70px;
+    }
+    .contact .contain .information{
+        width: 100%;
+    }
+    .contact .contain .message form{
+        width: 100%;
+    }
+    .contact .contain .message .send{
+        margin-top: 10px;
+    }
+}
+
+/* untuk layar max 480px (HP kecil) */
+@media (max-width: 480px) {
+    .hero{
+        gap: 10px;
+        padding: 0 50px;
+    }
+    .hero .title h1{
+        font-size: 18px;
+    }
+    .hero .title p{
+        font-size: 12px;
+    }
+    .intro{
+        margin-bottom: 20px;
+    }
+    .view{
+        margin-bottom: 20px;
+    }
+    .view a{
+        font-size: 14px;
+    }
+
+    /* -----section about----- */
+    .about{
+        padding: 35px 70px;
+    }
+    .about h1{
+        font-size: 36px;
+    }
+    .about img{
+        width: 100%;
+        height: 100%;
+    }
+    .about p{
+        text-indent: 3em;
+        font-size: 14px;
+    }
+    .about a{
+        font-size: 14px;
+    }
+
+    /* -----section project----- */
+    .project{
+        padding: 30px 70px;
+    }
+    .project .title h1{
+        font-size: 36px;
+    }
+    .project .title p{
+        font-size: 14px;
+    }
+
+    /* -----section skills----- */
+    .skills{
+        padding: 25px;
+    }
+    .skills h1{
+        font-size: 36px;
+    }
+    .skills .container .item{
+        width: fit-content;
+    }
+    .skills .container .item h2{
+        font-size: 16px;
+    }
+    .skills .container .item p{
+        font-size: 14px;
+    }
+
+    /* -----section contact----- */
+    .contact{
+        padding: 20px 30px;
+    }
+    .contact .title h1{
+        font-size: 36px;
+    }
+    .contact .title p{
+        font-size: 14px;
+    }
+    .contact .contain .information i{
+        font-size: x-large;
+    }
+    .contact .contain .information h5{
+        font-size: 14px;
+    }
+    .contact .contain .information p{
+        font-size: 16px;
+    }
+    .contact .contain .message input{
+        font-size: 16px;
+    }
+}

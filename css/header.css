@@ -1,0 +1,82 @@
+/* * {
+  font-family: 'Poppins', sans-serif !important;
+} */
+/* body{
+    width: 100%;
+} */
+nav{
+    display: flex;
+    padding: 15px 90px;
+    background-color: #FAF9EE;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Montserrat';
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+nav ul li{
+    list-style: none;
+    display: inline;
+    margin-left: 70px;
+    align-items: center;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+}
+nav ul li a:hover{
+  border-bottom: 2px solid #556070;
+}
+#menu-toggle{
+    display: none;
+}
+
+/* untuk layar max 768px (tablet & HP) */
+@media (max-width: 768px) {
+  #menu-toggle{
+    display: block;
+    font-size: 1.5em;
+    cursor: pointer;
+  }
+  /* nav{
+    padding: 0 50px;
+  } */
+  nav ul{
+    display: none;
+    flex-direction: column;
+    background: #FAF9EE;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 35%;
+    padding: 10px;
+    height: 100%;
+    margin-top: 10%;
+  }
+  nav ul li{
+    margin-top: 20px;
+    margin-left: 0;
+  }
+  nav ul.show{
+    display: flex;
+  }
+}
+
+/* untuk layar max 480px (HP kecil) */
+@media (max-width: 480px) {
+  nav{
+    padding: 0 50px;
+  }
+  nav h1{
+    font-size: 20px;
+  }
+  nav ul{
+    margin-top: 15%;
+  }
+  nav ul li a{
+    font-size: 14px;
+  }
+}
